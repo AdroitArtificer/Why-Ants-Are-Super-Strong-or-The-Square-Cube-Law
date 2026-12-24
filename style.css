@@ -1,0 +1,31 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 150px 1fr;
+    font-size: 2rem;
+    grid-template-areas: 
+    "nav"
+    "main";
+}
+
+nav{
+    padding: 10px;
+    grid-area: nav;
+    background-color: rgb(204, 125, 204);
+    font-family: sans-serif;
+}
+
+main{
+    grid-area: main;
+    background-color: rgb(154, 230, 170);
+    padding: 20px;
+}
+
+.intro{
+    color:red;
+}
