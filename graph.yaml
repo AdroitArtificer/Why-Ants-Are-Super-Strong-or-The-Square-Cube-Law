@@ -1,0 +1,10 @@
+params:
+- {name: a, value: 3, min: 0, max: 10, round: 0.1}
+layout:
+  HTMLPlusSidebarLayout:
+    html: "`<p>The value of $a$ is ${params.a.toFixed(1)}.</p>`"
+    sidebar:
+      controls:
+      - title: Nicely Rounding Parameters
+        sliders:
+        - {param: a, label: a}
