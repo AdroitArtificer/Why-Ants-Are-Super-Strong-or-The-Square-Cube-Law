@@ -2,7 +2,9 @@
     padding: 0;
     margin: 0;
 }
-
+p{
+    padding: 30px
+}
 body {
     display: grid;
     grid-template-columns: 1fr;
@@ -14,18 +16,43 @@ body {
 }
 
 nav{
-    padding: 10px;
+    padding: 20px;
     grid-area: nav;
     background-color: rgb(204, 125, 204);
+    font-size: 3rem;
     font-family: sans-serif;
 }
 
 main{
     grid-area: main;
     background-color: rgb(154, 230, 170);
-    padding: 20px;
+    /* padding: 20px; */
 }
 
-.intro{
+/* .intro{
     color:red;
+} */
+
+#unitArea{
+    display: inline-block;
+    width: 50px;
+    height: 50px;
+    background: rgb(238, 142, 64);
+    border: 8px solid rgb(190, 114, 52);
+    border-radius: 10%;
+    font-size: 15px;
+    
+}
+
+#areaAnimal{
+    display: inline-block;
+    width: 50px;
+    height: 50px;
+    background: rgb(238, 142, 64);
+    border: 8px solid rgb(190, 114, 52);
+    border-radius: 10%;
+}
+
+footer{
+    padding: 20px
 }

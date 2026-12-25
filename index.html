@@ -2,11 +2,10 @@
 <html>
     <header>
         <link href = "style.css" rel = "stylesheet">
-        <script src = "script.js"></script>
     </header>
     <body>
         <nav>
-           Why Ants Are Super Strong, or, The Square-Cube Law   
+            Why Ants Are Super-Strong, or, The Square-Cube Law   
         </nav>
         <main>
             <p class = "intro">
@@ -33,27 +32,44 @@
             </p>
             <p>
                 Their strength depends on the cross-sectional area of their bones and muscles.
-                Try seeing how changing the length of the animal changes its
-                cross-sectional area: 
-                <!-- img -->
-                <!-- interactive here -->
+                Try changing the length (and height and width) of the animal with
+                the slider and see how its
+                cross-sectional area changes: 
+            </p>
+            <!-- img -->
+            <!-- interactive here -->
+            <div class = "interactive">
+                <input type ="range" id = "lengthAreaSlider" min ="1" max="10" value = "1">
+                <div id = "unitArea">
+                    1  unit(s)<sup>2</sup> 
+                </div>
+                <div id = "areaAnimal"></div>
+                <p>
+                    Length of animal: <span id = "lengthLabel_1">1</span> unit(s)
+                    <br>Cross-sectional area of animal: <span id = "areaLabel_1"> 1 </span> unit(s)<sup>2</sup>
+                </p>
+                
+            </div>
+            <p>
                 The cross-sectional area grows with the square of the length. 
-                This should make sense: The wider and thicker the bone and muscle, the more
+                This should make sense: The wider and thicker the bone and muscle of the animal, the more
                 weight it can bear, and so the animal is stronger.
             </p>
             <p>
-                The greater their volume, the more cells they have, so they are 
-                heavier and their more heat is released when respiring.
-                Try seeing how changing the length of the animal changes its
-                volume: 
+                All animals are made of cells. The greater their volume, the
+                more cells they have, so the heavier the animal is.
+                <!-- and more heat is released by their cells when respiring. -->
+                Try changing the length of the animal and see how its
+                volume changes: 
                 <!-- img -->
                 <!-- interactive here -->
                 The volume of the animal grows with the cube of the length.
-                This should make sense: the taller, wider and longer the animal the heavier it should be. 
+                This should make sense: the taller, wider and longer the animal,
+                the heavier it should be. 
             </p>
             <p>
                 Try changing the length and see what happens to the 
-                surface-area to volume ratio:
+                surface-area to volume ratio of the animal:
                 <!-- interactable, perhaps even graph -->
                 Observe that the volume of the animal grows a lot faster than its cross-sectional
                 area. 
@@ -64,9 +80,12 @@
                 that we (not to mention elephants) could only dream of. 
             </p>
         </main>
-              
-        <footer>Written by: Mimar Aalam, 2026-12-24 
+        
+        <footer>An entry into the Explorables Challenge by Hack Club
+            <br>Written by: Mimar Aalam, 2026-12-24 
             <br>Inspired by: <em>Math With Bad Drawings, Just the Right Size</em>
-            <br> Produced:</footer>
+            <br> Produced:
+        </footer>
+        <script src = "script.js"></script>
     </body>
 </html>
