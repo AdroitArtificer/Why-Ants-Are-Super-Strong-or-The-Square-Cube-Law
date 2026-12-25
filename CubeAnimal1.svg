@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="121.15163mm"
+   height="139.89384mm"
+   viewBox="0 0 121.15163 139.89385"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   sodipodi:docname="CubeAnimal1.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(3.2918482,-29.271814)">
+    <path
+       style="fill:#ee8e40;fill-opacity:1;stroke:#000000;stroke-width:0.499999;stroke-linejoin:round;paint-order:markers stroke fill"
+       d="m 0,66.145832 v 66.145828 l 57.283971,33.07292 V 99.218749 Z"
+       id="path20" />
+    <path
+       style="fill:#f5bc8e;fill-opacity:1;stroke:#000000;stroke-width:0.499999;stroke-linejoin:round;paint-order:markers stroke fill"
+       d="M 0,66.145832 57.283971,33.072916 114.56794,66.145832 57.283971,99.218749 Z"
+       id="path21" />
+    <path
+       style="fill:#c66311;fill-opacity:1;stroke:#000000;stroke-width:0.499999;stroke-linejoin:round;paint-order:markers stroke fill"
+       d="M 57.283971,165.36458 114.56794,132.29166 V 66.145832 L 57.283971,99.218749 Z"
+       id="path22" />
+    <!-- <rect
+       style="fill:none;fill-opacity:1;stroke:none;stroke-width:0.499999;stroke-linejoin:round;stroke-opacity:1;paint-order:markers stroke fill"
+       id="rect1"
+       width="121.15163"
+       height="139.89384"
+       x="-3.2918482"
+       y="29.271814"
+       inkscape:label="rect1 invisible" /> -->
+  </g>
+</svg>
