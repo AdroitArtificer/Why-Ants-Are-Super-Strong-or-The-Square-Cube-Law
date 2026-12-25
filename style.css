@@ -5,26 +5,37 @@
 :root{
     --animalBodyColor: rgb(238, 142, 64);
     --animalBorderColor: rgb(190, 114, 52);
+    --backgroundColor: #4faabd;
 }
+
+#author{
+    text-align: end;
+    color: white;
+    padding: 20px;
+    background-color: var(--backgroundColor);
+    grid-area: author;
+}
+
 p{
     padding: 30px
 }
 body {
     display: grid;
     grid-template-columns: 1fr;
-    grid-template-rows: 150px 1fr;
+    grid-template-rows: 130px auto 1fr;
     font-size: 2rem;
     grid-template-areas: 
     "nav"
-    "main";
+    "author"
+    "main"
+    "footer";
 }
 
 nav{
-    background-color: #4faabd;
+    background-color: var(--backgroundColor);
     color: white;
     padding: 20px;
     grid-area: nav;
-    /* background-color: rgb(204, 125, 204); */
     font-size: 3rem;
     font-family: sans-serif;
 }
@@ -71,5 +82,8 @@ main{
 }
 
 footer{
-    padding: 20px
+    color: white;
+    background-color: var(--backgroundColor);
+    grid-area: footer;
+    padding: 20px;
 }

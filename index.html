@@ -2,11 +2,13 @@
 <html>
     <header>
         <link href = "style.css" rel = "stylesheet">
+        <link href = "kg-lib.css" rel = "stylesheet">
     </header>
     <body>
         <nav>
             Why Ants Are Super-Strong, or, The Square-Cube Law   
         </nav>
+        <div id="author">by Mimar Aalam, 2026</div>
         <main>
             <p class = "intro">
                 Leafcutter ants can lift <a href = "https://pubmed.ncbi.nlm.nih.gov/31138634/">700% to 800%</a> their body weight when
@@ -64,7 +66,8 @@
                 volume changes: 
                 <!-- img -->
             </p>
-            <div class = interactive style = "width: 1600; height: 1200;">
+            <!-- Commenting out this div because it seems to cause errors -->
+            <!-- <div class = interactive style = "width: 1600px; height: 900px;"> -->
                 <svg
                 width="121.15163mm"
                 height="139.89384mm"
@@ -333,7 +336,7 @@
                     </g> -->
                 </g>
                 </svg>
-            </div>
+            <!-- </div> -->
             <p>
                 Drag the slider: <input type = "range" id = "lengthVolumeSlider" min = "1" max = "10" value ="1">
                 <br>Length of animal: <span id = "lengthLabel_2">1</span> unit(s)
@@ -351,7 +354,6 @@
             </p>
             <!-- interactable, perhaps even graph -->
             <br>
-            <div class = "kg-container" src = "graph.yaml"></div>
             <p>
                 Drag the slider: <input type = "range" id = "lengthAreaVolumeSlider" min = "1" max = "10" value ="1">
                 <br>Length of animal: <span id = "lengthLabel_3">1</span> unit(s)
@@ -361,7 +363,7 @@
             </p>
             <p>
                 Observe that the volume of the animal grows a lot faster than its cross-sectional
-                area, so the surface-area-to volume ratio decreases for bigger animals.
+                area, so the surface-area-to-volume ratio decreases for bigger animals.
                 Big animals have more muscle and bone than small animals, but 
                 weigh a <em>lot</em> more, so are less strong relative to 
                 their body weight. Thus, tiny ants can perform feats of strength
@@ -371,9 +373,16 @@
         </main>
         
         <footer>An entry into the Explorables Challenge by Hack Club
-            <br>Written by: Mimar Aalam, 2026-12-24 
-            <br>Inspired by: <em>Math With Bad Drawings, Just the Right Size</em>
-            <br> Produced:
+            <br>Written by: Mimar Aalam, 2026-12-24 <br>
+            <br>This Explorable was inspired by these sources: 
+            <br>Math with Bad Drawings, chapter 8, by Ben Orlin
+            <br>Just The Right Size, by Nicola Davies and Neal Layton
+            <br>Engineering Animals: How Life Works, chapter 1, by Mark Denny and Alan McFadzean
+            <br>Kurzgesagt - In a Nutshell's <a href ="https://youtu.be/f7KSfjv4Oq0?si=L_fSs_Ffd3SvqBV7">YouTube video</a> series Life & Size
+            <br><a href="https://jayhosler.com/SA_lowres.pdf">Big Ideas About Surface Area And Volume,</a> by Jay Hosler <br>
+            <br> Produced: The code was written in VS Code and the SVGs was drawn in Inkscape, and the
+images were drawn in Krita by me. No AI was used to write the text, code or 
+draw any images in my website. 
         </footer>
         <script src = "script.js"></script>
     </body>
