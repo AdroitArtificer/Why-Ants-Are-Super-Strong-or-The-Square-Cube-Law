@@ -79,10 +79,16 @@
                 All animals are made of cells. The greater their volume, the
                 more cells they have, so the heavier the animal is.
                 <!-- and more heat is released by their cells when respiring. -->
+            </p>
+            <figure>
+                <img src = "cubeAnimalCells.png" alt = "an animal and its cells">
+                <figcaption>This cube-animal is made of billions of cells.</figcaption>
+            </figure>
+            <p>
                 Try changing the length of the animal and see how its
                 volume changes: 
-                <!-- img -->
             </p>
+                <!-- img -->
             <!-- Commenting out this div because it seems to cause errors -->
             <!-- <div class = interactive style = "width: 1600px; height: 900px;"> -->
                 <svg
@@ -362,16 +368,13 @@
             <p>
                 The volume of the animal grows with the cube of the length.
                 This should make sense: the taller, wider and longer the animal,
-                the heavier it should be. 
+                the more cells it should have and so the heavier it should be. 
             </p>
+            <!-- interactable, perhaps even graph -->
             <p>
                 
                 Try changing the length and see what happens to the 
-                surface-area-to-volume ratio of the animal:
-            </p>
-            <!-- interactable, perhaps even graph -->
-            <br>
-            <p>
+                surface-area-to-volume ratio of the animal:<br>
                 Drag the slider: <input type = "range" id = "lengthAreaVolumeSlider" min = "1" max = "10" value ="1">
                 <br>Length of animal: <span id = "lengthLabel_3">1</span> unit(s)
                 <br>Cross-sectional area of animal: <span id = "areaLabel_2"> 1 </span> unit(s)<sup>2</sup>
@@ -381,11 +384,18 @@
             <p>
                 Observe that the volume of the animal grows a lot faster than its cross-sectional
                 area, so the surface-area-to-volume ratio decreases for bigger animals.
-                Big animals have more muscle and bone than small animals, but 
+                This applies to all animals, no matter what shape they are!
+            </p> 
+            <figure>
+                <img src = "animalShapes.png" alt ="a cube animal, a sphere animal and a cat">
+                <figcaption>The square-cube law applies to all animals, whether they are cube-shaped, sphere-shaped or cat-shaped.</figcaption>
+            </figure>
+            <p>
+                This is the square-cube law: big animals have more muscle and bone than small animals, but 
                 weigh a <em>lot</em> more, so are less strong relative to 
                 their body weight. Thus, tiny ants can perform feats of strength
                 that we (not to mention elephants) could only dream of. 
-            </p> 
+            </p>
             
         </main>
         
@@ -397,7 +407,7 @@
             <br>Engineering Animals: How Life Works, chapter 1, by Mark Denny and Alan McFadzean
             <br>Kurzgesagt - In a Nutshell's <a href ="https://youtu.be/f7KSfjv4Oq0?si=L_fSs_Ffd3SvqBV7">YouTube video</a> series Life & Size
             <br><a href="https://jayhosler.com/SA_lowres.pdf">Big Ideas About Surface Area And Volume,</a> by Jay Hosler <br>
-            <br> Produced: The code was written in VS Code and the SVGs was drawn in Inkscape, and the
+            <br> Produced: The code was written in VS Code, the SVGs was drawn in Inkscape, and the
 images were drawn in Krita by me. No AI was used to write the text, code or 
 draw any images in my website. 
         </footer>
