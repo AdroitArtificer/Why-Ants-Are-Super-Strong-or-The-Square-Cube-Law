@@ -5,6 +5,44 @@
 :root{
     --animalBodyColor: rgb(238, 142, 64);
     --animalBorderColor: rgb(190, 114, 52);
+    --backgroundColor: #4faabd;
+}
+
+#author{
+    text-align: end;
+    color: white;
+    padding: 20px;
+    background-color: var(--backgroundColor);
+    grid-area: author;
+    border-bottom: solid;
+    border-color: black;
+}
+img{
+    max-width: 90vw;
+    max-height: 80vh;
+    /* width: auto; */
+    height: auto;
+    display: block;
+    /* margin: auto centers this image */
+    margin: auto;
+    
+    /* object-fit: scale-down; */
+}
+figure{
+    /* background-color: rgb(185, 185, 185); */
+    padding:20px;
+    /* temporary border for dev use */
+    /* border: solid 5px; */
+}
+figcaption{
+    padding-top: 20px;
+    font-style: italic;
+    text-align: center;
+}
+.elephantVsAnt{
+    max-width: 90vw;
+    max-height: 40rem;
+    
 }
 p{
     padding: 30px
@@ -12,19 +50,20 @@ p{
 body {
     display: grid;
     grid-template-columns: 1fr;
-    grid-template-rows: 150px 1fr;
+    grid-template-rows: 130px auto 1fr;
     font-size: 2rem;
     grid-template-areas: 
     "nav"
-    "main";
+    "author"
+    "main"
+    "footer";
 }
 
 nav{
-    background-color: #4faabd;
+    background-color: var(--backgroundColor);
     color: white;
     padding: 20px;
     grid-area: nav;
-    /* background-color: rgb(204, 125, 204); */
     font-size: 3rem;
     font-family: sans-serif;
 }
@@ -71,5 +110,8 @@ main{
 }
 
 footer{
-    padding: 20px
+    color: white;
+    background-color: var(--backgroundColor);
+    grid-area: footer;
+    padding: 20px;
 }

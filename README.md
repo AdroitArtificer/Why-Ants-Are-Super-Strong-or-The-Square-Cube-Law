@@ -4,8 +4,9 @@ This repository holds my entry into the Explorables Challenge, by Hack Club: htt
 This explorable explains why small animals are disproportionately stronger than 
 large animals, using the square-cube law.
 
-The code was written in VS Code and the SVG was drawn in Inkscape by me. No
-AI was used to write the text, code or draw any images in my website. 
+The code was written in VS Code and the SVGs was drawn in Inkscape, and the
+images were drawn in Krita by me. No AI was used to write the text, code or 
+draw any images in my website. 
 
 I was inspired to write about the square-cube law by these sources: 
 Math with Bad Drawings, chapter 8, by Ben Orlin;
