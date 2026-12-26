@@ -2,11 +2,13 @@
 <html>
     <header>
         <link href = "style.css" rel = "stylesheet">
+        <link href = "kg-lib.css" rel = "stylesheet">
     </header>
     <body>
         <nav>
             Why Ants Are Super-Strong, or, The Square-Cube Law   
         </nav>
+        <div id="author">by Mimar Aalam, 2026</div>
         <main>
             <p class = "intro">
                 Leafcutter ants can lift <a href = "https://pubmed.ncbi.nlm.nih.gov/31138634/">700% to 800%</a> their body weight when
@@ -20,21 +22,38 @@
                 The square-cube law. -->
                 This conundrum can be explained by a simple principle: the square-cube law. 
             </p>
+            <figure>
+                <img class = "elephantVsAnt" src="elephantVsAnt.png" alt="image of ant and elephant lifting weights">
+                <figcaption>That poor pachyderm is clearly struggling.</figcaption>
+            </figure>
             <p>
                 <!-- Let's do a thought experiment and simplify all animals into cubes of two different sizes:
                 Bigs and Smalls. Both cube-animals have to move around, respire, eat etc.
                 They only differ in size: Bigs are 2 meters long (and wide, and tall) 
                 while Smalls are 1 meter long (and wide and tall). -->
-                Let's do a thought experiment and simplify all animals into cubes.
+                Let's do a thought experiment and simplify an animals into cubes. Meet <em>Cubus Absurdus</em>, our model animal:
                 <!-- These animals have a side length of 1 meter.  -->
-                These cube-animals still have to move around, respire, eat etc.
                 <!-- Cube-animal -->
             </p>
+            <figure>
+                <img src="Cube animal 1.png" alt = "image of a simplified cube animal">
+                <figcaption>What strange beast is this? </figcaption>
+            </figure>
             <p>
-                Their strength depends on the cross-sectional area of their bones and muscles.
+                These cube-animals still have to move around, respire, eat etc.
+                Their strength depends on the cross-sectional area of their bones and muscles. 
+                You can think of the cross-sectional area as the area exposed when cutting 
+                an object in half, like cutting a slice of bread from a loaf.
+            </p>
+            <figure>
+                <img src = "crossSectionAnimal.png" alt="Cross-sectional area of cube animal">
+                <figcaption>Ouch! Taking a cross-section looks painful.</figcaption>
+            </figure>
+            <p>
                 Try changing the length (and height and width) of the animal with
                 the slider and see how its
                 cross-sectional area changes: 
+
             </p>
             <!-- img -->
             <!-- interactive here -->
@@ -60,11 +79,18 @@
                 All animals are made of cells. The greater their volume, the
                 more cells they have, so the heavier the animal is.
                 <!-- and more heat is released by their cells when respiring. -->
+            </p>
+            <figure>
+                <img src = "cubeAnimalCells.png" alt = "an animal and its cells">
+                <figcaption>This cube-animal is made of billions of cells.</figcaption>
+            </figure>
+            <p>
                 Try changing the length of the animal and see how its
                 volume changes: 
-                <!-- img -->
             </p>
-            <div class = interactive style = "width: 1600; height: 1200;">
+                <!-- img -->
+            <!-- Commenting out this div because it seems to cause errors -->
+            <!-- <div class = interactive style = "width: 1600px; height: 900px;"> -->
                 <svg
                 width="121.15163mm"
                 height="139.89384mm"
@@ -333,7 +359,7 @@
                     </g> -->
                 </g>
                 </svg>
-            </div>
+            <!-- </div> -->
             <p>
                 Drag the slider: <input type = "range" id = "lengthVolumeSlider" min = "1" max = "10" value ="1">
                 <br>Length of animal: <span id = "lengthLabel_2">1</span> unit(s)
@@ -342,16 +368,13 @@
             <p>
                 The volume of the animal grows with the cube of the length.
                 This should make sense: the taller, wider and longer the animal,
-                the heavier it should be. 
+                the more cells it should have and so the heavier it should be. 
             </p>
+            <!-- interactable, perhaps even graph -->
             <p>
                 
                 Try changing the length and see what happens to the 
-                surface-area-to-volume ratio of the animal:
-            </p>
-            <!-- interactable, perhaps even graph -->
-            <br>
-            <p>
+                surface-area-to-volume ratio of the animal:<br>
                 Drag the slider: <input type = "range" id = "lengthAreaVolumeSlider" min = "1" max = "10" value ="1">
                 <br>Length of animal: <span id = "lengthLabel_3">1</span> unit(s)
                 <br>Cross-sectional area of animal: <span id = "areaLabel_2"> 1 </span> unit(s)<sup>2</sup>
@@ -360,19 +383,33 @@
             </p>
             <p>
                 Observe that the volume of the animal grows a lot faster than its cross-sectional
-                area, so the surface-area-to volume ratio decreases for bigger animals.
-                Big animals have more muscle and bone than small animals, but 
+                area, so the surface-area-to-volume ratio decreases for bigger animals.
+                This applies to all animals, no matter what shape they are!
+            </p> 
+            <figure>
+                <img src = "animalShapes.png" alt ="a cube animal, a sphere animal and a cat">
+                <figcaption>The square-cube law applies to all animals, whether they are cube-shaped, sphere-shaped or cat-shaped.</figcaption>
+            </figure>
+            <p>
+                This is the square-cube law: big animals have more muscle and bone than small animals, but 
                 weigh a <em>lot</em> more, so are less strong relative to 
                 their body weight. Thus, tiny ants can perform feats of strength
                 that we (not to mention elephants) could only dream of. 
-            </p> 
+            </p>
             
         </main>
         
         <footer>An entry into the Explorables Challenge by Hack Club
-            <br>Written by: Mimar Aalam, 2026-12-24 
-            <br>Inspired by: <em>Math With Bad Drawings, Just the Right Size</em>
-            <br> Produced:
+            <br>Written by: Mimar Aalam, 2026-12-24 <br>
+            <br>This Explorable was inspired by these sources: 
+            <br>Math with Bad Drawings, chapter 8, by Ben Orlin
+            <br>Just The Right Size, by Nicola Davies and Neal Layton
+            <br>Engineering Animals: How Life Works, chapter 1, by Mark Denny and Alan McFadzean
+            <br>Kurzgesagt - In a Nutshell's <a href ="https://youtu.be/f7KSfjv4Oq0?si=L_fSs_Ffd3SvqBV7">YouTube video</a> series Life & Size
+            <br><a href="https://jayhosler.com/SA_lowres.pdf">Big Ideas About Surface Area And Volume,</a> by Jay Hosler <br>
+            <br> Produced: The code was written in VS Code, the SVGs was drawn in Inkscape, and the
+images were drawn in Krita by me. No AI was used to write the text, code or 
+draw any images in my website. 
         </footer>
         <script src = "script.js"></script>
     </body>
