@@ -15,7 +15,31 @@
     background-color: var(--backgroundColor);
     grid-area: author;
 }
-
+img{
+    max-width: 90vw;
+    max-height: 40rem;
+    /* width: auto; */
+    height: auto;
+    display: block;
+    /* margin: auto centers this image */
+    margin: auto;
+    
+    /* object-fit: scale-down; */
+}
+figure{
+    padding:20px;
+    /* temporary border for dev use */
+    border: solid 5px;
+}
+figcaption{
+    font-style: italic;
+    text-align: center;
+}
+.elephantVsAnt{
+    max-width: 90vw;
+    max-height: 40rem;
+    
+}
 p{
     padding: 30px
 }
